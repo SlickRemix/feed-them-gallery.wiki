@@ -1,9 +1,9 @@
-### Overriding default templates by Creating a new Template file in your theme.
+## Overriding default templates by Creating a new Template file in your theme.
 
-## Why do it?
+### Why do it?
 By overriding the default templates you can edit the template(s) safely without having to worry if our plugin updates are going to erase your changes to them. 
 
-## How to do it.
+### How to do it.
 First, we need to start by creating a folder in your theme or child theme root.
 
 **Please note:**
@@ -27,7 +27,7 @@ Now paste this file into the folder we created in your themes root called _ft-ga
 
 That's it! Your new template file(s) will now override the default templates the Feed Them Gallery plugin was using. If you decide you want to go back to using the default templates just delete the custom template file and it should return to using the plugins default template. 
 
-## It Didn't work?!
+### It Didn't work?!
 If you aren't seeing the changes be sure you put the folder on the root of the theme or child theme and make sure that is the theme you currently have active. 
 
  
