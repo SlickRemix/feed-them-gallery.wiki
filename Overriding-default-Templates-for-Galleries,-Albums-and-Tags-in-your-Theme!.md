@@ -20,7 +20,7 @@ Go to the root of your WordPress via FTP and wp-content > plugins > feed-them-ga
 
 Now paste this file into the folder we created in your themes root called _ft-gallery_. 
 
-That's it! Your new template file(s) will now override the default templates the Feed Them Gallery plugin was using. You can edit this file safely without having to worry if our plugin updates are going to erase your changes. If you decide you want to go back to using the default templates just delete the custom template file and it should return to using the plugins default template. 
+That's it! Your new template file(s) will now override the default templates the Feed Them Gallery plugin was using. If you decide you want to go back to using the default templates just delete the custom template file and it should return to using the plugins default template. 
 
 ## It Didn't work?!
 If you aren't seeing the changes be sure you put the folder on the root of the theme or child theme and make sure that is the theme you currently have active. 
