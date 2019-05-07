@@ -2,7 +2,7 @@
 First, we need to start by creating a folder in your theme or child theme root.
 
 **Please note:**
-* The Folder must be located in the Theme or Child Themes root.
+* The folder/directory must be located in the Theme or Child Themes root.
 * The folder/directory must be named _ft-gallery_ exactly.
 
 Next, You'll need to copy the template file for the template you are trying you want to customize. **WARNING:** DO NOT delete or remove the file(s) you are about to copy if you do the Feed Them Gallery plugin will not have a fallback template and this could cause errors on your website.
