@@ -1,4 +1,9 @@
 ### Overriding default templates by Creating a new Template file in your theme.
+
+## Why do it?
+By overriding the default templates you can edit the template(s) safely without having to worry if our plugin updates are going to erase your changes to them. 
+
+## How to do it.
 First, we need to start by creating a folder in your theme or child theme root.
 
 **Please note:**
