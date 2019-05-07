@@ -1,4 +1,4 @@
-### Before Creating a Template.
+### Overriding by Creating a new Template file in your theme.
 First, we need to start by creating a folder in your theme or child theme root.
 
 **Please note:**
